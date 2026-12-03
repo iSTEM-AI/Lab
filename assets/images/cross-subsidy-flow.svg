@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="1-for-3 Cross-Subsidy Social Impact Model">
+  <rect width="880" height="300" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="32" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#141923">Sustainable Dual-Engine Cross-Subsidy Model</text>
+  <text x="32" y="56" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#64748B">Commercial academic-integrity demand directly funds equitable public STEM access</text>
+
+  <!-- Left: Private / International -->
+  <g transform="translate(32, 82)">
+    <rect width="246" height="186" rx="16" fill="#EFF6FF" stroke="#1663A8" stroke-width="2"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#1663A8">ENGINE 1 · PRIVATE &amp; INT'L</text>
+    <text x="18" y="64" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="900" fill="#141923">$20<tspan font-size="13" font-weight="600" fill="#475569"> / student / yr</tspan></text>
+    <text x="18" y="94" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">• Video-verified lab grading</text>
+    <text x="18" y="114" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">• Anti-cheating reasoning logs</text>
+    <text x="18" y="134" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">• Cambridge, IB &amp; AP alignment</text>
+    <rect x="18" y="150" width="210" height="24" rx="12" fill="#1663A8"/>
+    <text x="123" y="166" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#FFF">1 Paid Seat Funds 3 Public Seats</text>
+  </g>
+
+  <!-- Center: PaaS Core -->
+  <g transform="translate(316, 98)">
+    <rect width="248" height="154" rx="16" fill="#141923"/>
+    <circle cx="124" cy="40" r="20" fill="#FBB017"/>
+    <text x="124" y="46" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="900" fill="#141923">AI</text>
+    <text x="124" y="82" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Shared PaaS Core</text>
+    <text x="124" y="102" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">Edge-CV + Concise Socratic Prompts</text>
+    <rect x="34" y="116" width="180" height="24" rx="12" fill="#7AC143"/>
+    <text x="124" y="132" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF">&lt;$0.85/student/yr compute</text>
+  </g>
+
+  <!-- Right: Public & NGO Sponsored -->
+  <g transform="translate(602, 82)">
+    <rect width="246" height="186" rx="16" fill="#F7FEE7" stroke="#7AC143" stroke-width="2"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#4D7C0F">ENGINE 2 · NGO / CSR / PUBLIC</text>
+    <text x="18" y="64" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="900" fill="#141923">$5<tspan font-size="13" font-weight="600" fill="#475569"> / student / yr</tspan></text>
+    <text x="18" y="94" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">• Zero cost to underserved youth</text>
+    <text x="18" y="114" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">• Bundled teacher PLC training</text>
+    <text x="18" y="134" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">• Audited ABCE &amp; SRL impact</text>
+    <rect x="18" y="150" width="210" height="24" rx="12" fill="#7AC143"/>
+    <text x="123" y="166" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#FFF">Shared WAEC Regional Scale</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M278 175 L312 175" stroke="#1663A8" stroke-width="3"/>
+  <path d="M566 175 L598 175" stroke="#7AC143" stroke-width="3"/>
+</svg>

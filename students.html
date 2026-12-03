@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Micro-Lab Hub | iSTEM AI Lab</title>
+  <meta name="description" content="Interactive 4-step Predict-Capture-Diagnose-Defend smartphone computer vision micro-labs for secondary STEM students.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="iSTEM AI Lab Home">
+        <img src="assets/images/iSTEMAILab.png" alt="iSTEM AI Lab Logo" class="brand-logo">
+        <span class="brand-tag">EdTech PaaS</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="students.html" class="active">Students</a></li><li><a href="teachers.html">Teachers</a></li><li><a href="institutions.html">Schools & NGOs</a></li><li><a href="platform.html">PaaS & Research</a></li><li><a href="graphics-prompts.html">Visual Prompt Kit</a></li><li><a href="students.html#socratic-sandbox" class="nav-cta">Try Live Lab</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-banner circuit-bg">
+      <div class="container">
+        <span class="eyebrow gold">Student Lab Hub · Shared Pod &amp; Offline Ready</span>
+        <h1>Do Real Science With What You Have—And Prove Your Own Thinking</h1>
+        <p class="lead">No fancy lab sensors required. Form a classroom pod of 4–6 teammates around a single smartphone, run physical experiments with everyday materials, and challenge our Socratic AI coach without taking shortcuts.</p>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 4-STEP SOCRATIC LAB SANDBOX -->
+    <section class="section" id="socratic-sandbox">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Live Interactive Demo</span>
+          <h2>Try the 4-Step Anti-Offloading Socratic Micro-Lab</h2>
+          <p class="lead">Pick an experiment below. Try clicking <em>"Just Give Me the Answer"</em> first to see how the guardrail protects your brain, then complete the real Predict &rarr; Capture &rarr; Diagnose &rarr; Defend loop.</p>
+        </div>
+
+        <div class="sandbox-shell">
+          <div class="sandbox-topbar">
+            <div><strong>iSTEM Pod Session #04</strong> · Offline-First Web Prototype</div>
+            <div style="display:flex;gap:10px;align-items:center;">
+              <span style="font-size:0.82rem;color:#7AC143;font-weight:700;">● Edge-CV Ready</span>
+              <button type="button" id="btn-reset-lab" class="btn btn-outline btn-sm">Reset Lab</button>
+            </div>
+          </div>
+
+          <div class="sandbox-body">
+            <div style="margin-bottom:20px;">
+              <label for="lab-select" style="font-weight:800;font-size:0.9rem;">Select a Practical Micro-Lab:</label>
+              <select id="lab-select" class="lab-input" style="max-width:520px;">
+                <option value="pendulum">Physics: Simple Pendulum &amp; Gravity (g) — Motion Tracking</option>
+                <option value="flame">Chemistry: Metal Ion Flame Test — CV Spectroscopy</option>
+                <option value="water">General Science: Sand-Charcoal Water Filter — pH &amp; Turbidity</option>
+              </select>
+            </div>
+
+            <div id="lab-meta" class="alert-box alert-blue" style="margin-bottom:20px;"></div>
+
+            <div class="step-pills">
+              <div class="step-pill active" id="pill-1">01 · Predict</div>
+              <div class="step-pill" id="pill-2">02 · Capture (CV)</div>
+              <div class="step-pill" id="pill-3">03 · Diagnose</div>
+              <div class="step-pill" id="pill-4">04 · Defend</div>
+            </div>
+
+            <!-- Step 1 -->
+            <div id="step-panel-1">
+              <h3>Step 1: Lock In Your Pod's Prediction</h3>
+              <p id="lab-prompt" style="color:var(--slate-700);font-weight:600;"></p>
+              <label for="predict-input" style="font-weight:700;font-size:0.88rem;">Your Hypothesis &amp; Reasoning (required before camera unlocks):</label>
+              <textarea id="predict-input" class="lab-input" rows="3" placeholder="Example: I predict the heavier bob will swing slower because... (write your genuine guess!)"></textarea>
+              <div class="btn-row" style="margin-top:14px;">
+                <button type="button" id="btn-lock-predict" class="btn btn-primary">Lock Hypothesis &amp; Unlock Camera &rarr;</button>
+                <button type="button" id="btn-cheat-block" class="btn btn-danger-soft">Just Give Me the Answer</button>
+              </div>
+              <div id="cheat-msg" class="alert-box alert-red hidden"></div>
+            </div>
+
+            <!-- Step 2 -->
+            <div id="step-panel-2" class="hidden">
+              <h3>Step 2: Capture Physical Proof With Your Smartphone Camera</h3>
+              <p style="color:var(--slate-600);">Position one shared smartphone 40 cm from your tabletop setup. Our on-device computer-vision model extracts coordinates/color spectra locally—no faces are captured and no mobile data is needed during measurement.</p>
+              <div class="btn-row">
+                <button type="button" id="btn-run-cv" class="btn btn-gold">Simulate Smartphone CV Capture</button>
+                <button type="button" id="btn-to-diagnose" class="btn btn-primary hidden">Compare With Prediction (Step 3) &rarr;</button>
+              </div>
+              <div id="cv-output" class="alert-box alert-blue hidden"></div>
+            </div>
+
+            <!-- Step 3 -->
+            <div id="step-panel-3" class="hidden">
+              <h3>Step 3 &amp; 4: Diagnose Discrepancy &amp; Teach-Back Defense</h3>
+              <div id="socratic-question-box" class="alert-box alert-gold" style="margin-bottom:16px;"></div>
+              <label for="defense-input" style="font-weight:700;font-size:0.88rem;">Your Own-Words Explanation (Text or Voice Teach-Back):</label>
+              <textarea id="defense-input" class="lab-input" rows="4" placeholder="Explain in your own words what your camera measurement proved and why..."></textarea>
+              <div class="btn-row" style="margin-top:14px;">
+                <button type="button" id="btn-submit-defense" class="btn btn-green">Submit Teach-Back &amp; Mint Reasoning Receipt</button>
+              </div>
+            </div>
+
+            <!-- Step 4 Receipt -->
+            <div id="step-panel-4" class="hidden">
+              <h3>Step 4 Complete: Original Thinker Artifact Verified</h3>
+              <p style="color:var(--slate-600);">Your pod's hypothesis, physical CV telemetry, and teach-back explanation have been bundled into an integrity-verified portfolio artifact for your teacher.</p>
+            </div>
+
+            <div id="mastery-receipt" class="hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHARED POD ROLES & ACCESSIBILITY -->
+    <section class="section" style="background:#FFF;border-top:1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow green">Inclusive Shared-Pod Collaboration</span>
+          <h2>One Smartphone. Five Active Student Roles. Zero Passive Observers.</h2>
+          <p class="lead">Designed for real classrooms of 40–60 learners—supporting Universal Design for Learning (UDL) and neurodiverse students with voice teach-back, visual timers, and rotating roles.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card card-accent-gold">
+            <h3>Role Rotation Built In</h3>
+            <p style="color:var(--slate-600);font-size:0.93rem;">Each lab automatically rotates students across <strong>Apparatus Builder</strong>, <strong>Camera Operator</strong>, <strong>Hypothesis Scribe</strong>, and <strong>Teach-Back Spokesperson</strong> so every girl and boy touches the science.</p>
+          </div>
+          <div class="card card-accent-blue">
+            <h3>Voice &amp; Multilingual Scaffolds</h3>
+            <p style="color:var(--slate-600);font-size:0.93rem;">Learners who think faster aloud than on paper—including dyslexic or multilingual students—can record 30-second voice teach-backs with adjustable reading scaffolds.</p>
+          </div>
+          <div class="card card-accent-green">
+            <h3>UNESCO Student AI Literacy Badges</h3>
+            <p style="color:var(--slate-600);font-size:0.93rem;">Students progress across four UNESCO AI competencies: <em>Human-Centred Mindset</em>, <em>Ethics of AI</em>, <em>AI Techniques</em>, and <em>AI System Design</em>—learning when to trust and question a computer-vision readout.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-wrap">
+            <img src="assets/images/iSTEMAILab.png" alt="iSTEM AI Lab" style="height:44px;width:auto;">
+          </div>
+          <p style="font-size:0.9rem;margin:0 0 12px;">Turning everyday smartphones into hands-on computer-vision science labs paired with an anti-offloading Socratic AI coach—built as an equitable Platform as a Service for classrooms worldwide.</p>
+          <p style="font-size:0.82rem;color:#94A3B8;margin:0;">Accra · Vancouver · Hong Kong · Global Partner Network</p>
+        </div>
+        <div>
+          <h4>Stakeholder Portals</h4>
+          <ul>
+            <li><a href="students.html">Student Micro-Lab Hub</a></li>
+            <li><a href="teachers.html">Teacher &amp; PLC Studio</a></li>
+            <li><a href="institutions.html">Schools, Ministries &amp; NGOs</a></li>
+            <li><a href="platform.html">PaaS APIs &amp; Research Hub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Standards &amp; Ethics</h4>
+          <ul>
+            <li><a href="teachers.html#curriculum">Ghana NaCCA SHS / WAEC</a></li>
+            <li><a href="teachers.html#curriculum">Cambridge IGCSE &amp; AP/IB</a></li>
+            <li><a href="platform.html#research">UNESCO AI Competency (2024–2026)</a></li>
+            <li><a href="institutions.html#safeguarding">Data Protection Act 843 &amp; COBIS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Brand &amp; Deployment</h4>
+          <ul>
+            <li><a href="graphics-prompts.html">AI Graphics Prompt Library</a></li>
+            <li><a href="students.html#socratic-sandbox">Interactive Socratic Sandbox</a></li>
+            <li><a href="institutions.html#calculator">Cross-Subsidy Impact Calculator</a></li>
+            <li><a href="https://sites.google.com/view/istem/home" target="_blank" rel="noopener">Live Project Site</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 iSTEM AI Lab. Human-Centered AI for Scientific Thinking.</span>
+        <span>Zero Facial Biometrics · Offline-First Edge CV · Anti-Offloading Pedagogy</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>

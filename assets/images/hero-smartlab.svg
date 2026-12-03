@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="iSTEM AI Lab Smartphone Computer Vision Micro-Lab">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0F7FF"/>
+      <stop offset="100%" stop-color="#FFFDF5"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1663A8"/>
+      <stop offset="100%" stop-color="#0E4478"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84CC16"/>
+      <stop offset="100%" stop-color="#4D7C0F"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F2942" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="circuitDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#1663A8" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="720" height="500" rx="28" fill="url(#bgGrad)"/>
+  <rect width="720" height="500" rx="28" fill="url(#circuitDots)"/>
+
+  <!-- Circuit Board Traces -->
+  <g stroke="#1663A8" stroke-width="2.5" fill="none" stroke-opacity="0.28">
+    <path d="M40 90 H130 L155 115 H220"/>
+    <circle cx="40" cy="90" r="5" fill="#FFF" stroke-width="2.5"/>
+    <path d="M510 80 H620 L650 110 V170"/>
+    <circle cx="650" cy="170" r="5" fill="#FFF" stroke-width="2.5"/>
+    <path d="M60 420 H180 L210 390"/>
+    <circle cx="60" cy="420" r="5" fill="#FFF" stroke-width="2.5"/>
+    <path d="M540 430 H660 L680 410"/>
+    <circle cx="680" cy="410" r="5" fill="#FFF" stroke-width="2.5"/>
+  </g>
+
+  <!-- Classroom Lab Bench -->
+  <rect x="44" y="348" width="632" height="22" rx="11" fill="#D6E4F0"/>
+  <rect x="64" y="370" width="592" height="10" rx="5" fill="#BBD0E4"/>
+
+  <!-- Physical Experiment 1: Simple Pendulum Stand (Left) -->
+  <g transform="translate(88, 128)">
+    <rect x="0" y="206" width="110" height="14" rx="5" fill="#1E293B"/>
+    <rect x="16" y="18" width="10" height="192" rx="4" fill="#475569"/>
+    <rect x="16" y="18" width="84" height="10" rx="4" fill="#475569"/>
+    <!-- Swing Arc -->
+    <path d="M46 156 Q80 175 118 148" stroke="#1663A8" stroke-width="2" stroke-dasharray="5,5" fill="none"/>
+    <!-- Pendulum String & Bob -->
+    <line x1="80" y1="28" x2="112" y2="148" stroke="#1E293B" stroke-width="2.2"/>
+    <circle cx="112" cy="154" r="14" fill="url(#goldGrad)" stroke="#1E293B" stroke-width="2.5"/>
+    <!-- Angle arc -->
+    <path d="M80 72 A44 44 0 0 0 92 70" stroke="#E52521" stroke-width="2.5" fill="none"/>
+    <text x="95" y="74" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#E52521">θ = 18.4°</text>
+    <!-- CV Bounding Box -->
+    <rect x="92" y="134" width="40" height="40" rx="6" fill="none" stroke="#7AC143" stroke-width="2.5" stroke-dasharray="6,3"/>
+    <rect x="78" y="178" width="76" height="20" rx="6" fill="#7AC143"/>
+    <text x="116" y="192" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#FFF">T = 1.42 s</text>
+  </g>
+
+  <!-- Physical Experiment 2: Flame Test / Colorimetry Beaker (Right) -->
+  <g transform="translate(530, 178)">
+    <!-- Beaker -->
+    <path d="M18 66 L18 158 Q18 170 30 170 L98 170 Q110 170 110 158 L110 66" fill="#FFFFFF" fill-opacity="0.85" stroke="#1E293B" stroke-width="3"/>
+    <path d="M22 108 L106 108 L106 156 Q106 166 96 166 L32 166 Q22 166 22 156 Z" fill="#38BDF8" fill-opacity="0.45"/>
+    <line x1="12" y1="66" x2="116" y2="66" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+    <!-- Flame Icon above burner/wire -->
+    <path d="M64 14 C82 36 88 54 64 62 C40 54 46 36 64 14 Z" fill="#10B981" fill-opacity="0.88"/>
+    <path d="M64 30 C74 44 76 54 64 59 C52 54 54 44 64 30 Z" fill="#A7F3D0"/>
+    <!-- CV Target -->
+    <rect x="36" y="8" width="56" height="58" rx="8" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6,3"/>
+    <rect x="16" y="-20" width="96" height="22" rx="6" fill="#1663A8"/>
+    <text x="64" y="-5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#FFF">Cu²⁺ · 514 nm</text>
+  </g>
+
+  <!-- Central Smartphone Mounted in Pod Mode -->
+  <g transform="translate(232, 68)" filter="url(#shadow)">
+    <!-- Phone Outer Shell -->
+    <rect x="0" y="0" width="256" height="330" rx="30" fill="#141923"/>
+    <!-- Screen -->
+    <rect x="11" y="14" width="234" height="302" rx="22" fill="#FFFFFF"/>
+    <!-- Top Status Bar -->
+    <rect x="11" y="14" width="234" height="38" rx="22" fill="url(#blueGrad)"/>
+    <rect x="11" y="34" width="234" height="18" fill="url(#blueGrad)"/>
+    <text x="26" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#FFF">iSTEM Pod #04 · Offline CV</text>
+    <circle cx="226" cy="34" r="5" fill="#7AC143"/>
+
+    <!-- Live Camera Viewfinder inside phone -->
+    <rect x="22" y="62" width="212" height="114" rx="12" fill="#0F172A"/>
+    <!-- Scanning grid -->
+    <line x1="22" y1="119" x2="234" y2="119" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+    <line x1="128" y1="62" x2="128" y2="176" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+    <!-- Tracked waveform inside viewfinder -->
+    <path d="M34 136 Q58 84 82 136 T130 136 T178 136 T222 136" stroke="#FBB017" stroke-width="3" fill="none"/>
+    <circle cx="130" cy="136" r="6" fill="#7AC143" stroke="#FFF" stroke-width="2"/>
+    <rect x="30" y="70" width="98" height="20" rx="5" fill="#1663A8" fill-opacity="0.9"/>
+    <text x="38" y="84" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#FFF">g = 9.79 m/s²</text>
+    <rect x="154" y="70" width="72" height="20" rx="5" fill="#7AC143"/>
+    <text x="190" y="84" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#FFF">98% Match</text>
+
+    <!-- Socratic Coach Bubble -->
+    <rect x="22" y="186" width="212" height="72" rx="12" fill="#FFFBEB" stroke="#FBB017" stroke-width="1.8"/>
+    <circle cx="42" cy="208" r="11" fill="#FBB017"/>
+    <text x="42" y="212" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#141923">?</text>
+    <text x="60" y="204" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="800" fill="#92400E">SOCRATIC COACH · STEP 3</text>
+    <text x="60" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1E293B">Your prediction was 1.80s, but</text>
+    <text x="60" y="234" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1E293B">measured 1.42s. Why did mass</text>
+    <text x="60" y="248" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1E293B">NOT change the period?</text>
+
+    <!-- Bottom Progress Pills -->
+    <g transform="translate(22, 268)">
+      <rect x="0" y="0" width="48" height="24" rx="12" fill="#7AC143"/>
+      <text x="24" y="15.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#FFF">Predict</text>
+      <rect x="54" y="0" width="48" height="24" rx="12" fill="#7AC143"/>
+      <text x="78" y="15.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#FFF">Capture</text>
+      <rect x="108" y="0" width="52" height="24" rx="12" fill="#1663A8"/>
+      <text x="134" y="15.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#FFF">Diagnose</text>
+      <rect x="166" y="0" width="46" height="24" rx="12" fill="#E2E8F0"/>
+      <text x="189" y="15.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#64748B">Defend</text>
+    </g>
+  </g>
+
+  <!-- Floating Status Chips -->
+  <g filter="url(#shadow)">
+    <rect x="34" y="24" width="218" height="44" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="56" cy="46" r="10" fill="#7AC143"/>
+    <text x="56" y="50" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#FFF">✓</text>
+    <text x="74" y="42" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#141923">Zero Offloading Mode</text>
+    <text x="74" y="56" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Direct answers locked by design</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="468" y="426" width="222" height="48" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="492" cy="450" r="12" fill="#1663A8"/>
+    <text x="492" y="454" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#FFF">4:1</text>
+    <text x="512" y="446" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#141923">Shared Classroom Pods</text>
+    <text x="512" y="460" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">1 phone serves 4–6 students offline</text>
+  </g>
+</svg>

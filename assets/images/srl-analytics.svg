@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-label="ABCE AI Literacy and Self-Regulated Learning Analytics">
+  <rect width="880" height="320" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- Left: ABCE Radar -->
+  <g transform="translate(36, 26)">
+    <text x="0" y="20" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#141923">ABCE AI Literacy Growth</text>
+    <text x="0" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#64748B">Validated 4-Dimension Cohort Benchmark</text>
+    <!-- Radar grid -->
+    <g transform="translate(155, 168)">
+      <polygon points="0,-95 95,0 0,95 -95,0" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+      <polygon points="0,-65 65,0 0,65 -65,0" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+      <polygon points="0,-35 35,0 0,35 -35,0" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+      <line x1="0" y1="-95" x2="0" y2="95" stroke="#CBD5E1"/>
+      <line x1="-95" y1="0" x2="95" y2="0" stroke="#CBD5E1"/>
+      <!-- Pre-pilot polygon -->
+      <polygon points="0,-42 38,0 0,46 -34,0" fill="#94A3B8" fill-opacity="0.28" stroke="#64748B" stroke-width="2"/>
+      <!-- Post-pilot polygon -->
+      <polygon points="0,-82 78,0 0,86 -74,0" fill="#1663A8" fill-opacity="0.25" stroke="#1663A8" stroke-width="3"/>
+      <circle cx="0" cy="-82" r="4.5" fill="#FBB017" stroke="#1663A8" stroke-width="2"/>
+      <circle cx="78" cy="0" r="4.5" fill="#FBB017" stroke="#1663A8" stroke-width="2"/>
+      <circle cx="0" cy="86" r="4.5" fill="#FBB017" stroke="#1663A8" stroke-width="2"/>
+      <circle cx="-74" cy="0" r="4.5" fill="#FBB017" stroke="#1663A8" stroke-width="2"/>
+      <!-- Labels -->
+      <text x="0" y="-104" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#141923">Affective (Confidence)</text>
+      <text x="104" y="4" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#141923">Behavioral</text>
+      <text x="0" y="114" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#141923">Cognitive (Reasoning)</text>
+      <text x="-104" y="4" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#141923">Ethical</text>
+    </g>
+  </g>
+
+  <!-- Right: SRL Progression Bars -->
+  <g transform="translate(430, 26)">
+    <text x="0" y="20" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#141923">Anti-Offloading Telemetry Metrics</text>
+    <text x="0" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#64748B">Tracked per lab pod without facial surveillance or invasive monitoring</text>
+
+    <g transform="translate(0, 68)">
+      <text x="0" y="0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1E293B">Independent Hypothesis Formulation</text>
+      <text x="410" y="0" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1663A8">91%</text>
+      <rect x="0" y="10" width="410" height="14" rx="7" fill="#E2E8F0"/>
+      <rect x="0" y="10" width="373" height="14" rx="7" fill="#1663A8"/>
+    </g>
+
+    <g transform="translate(0, 122)">
+      <text x="0" y="0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1E293B">Error Diagnosis Without Direct Answers</text>
+      <text x="410" y="0" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#4D7C0F">84%</text>
+      <rect x="0" y="10" width="410" height="14" rx="7" fill="#E2E8F0"/>
+      <rect x="0" y="10" width="344" height="14" rx="7" fill="#7AC143"/>
+    </g>
+
+    <g transform="translate(0, 176)">
+      <text x="0" y="0" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1E293B">Original Teach-Back Defense Mastery</text>
+      <text x="410" y="0" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#B45309">88%</text>
+      <rect x="0" y="10" width="410" height="14" rx="7" fill="#E2E8F0"/>
+      <rect x="0" y="10" width="360" height="14" rx="7" fill="#FBB017"/>
+    </g>
+
+    <g transform="translate(0, 230)">
+      <rect width="410" height="44" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="16" y="19" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#141923">UNESCO AI Competency Mapped (2024–2026)</text>
+      <text x="16" y="35" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Human-Centred Mindset · AI Ethics · Scientific Inquiry · System Design</text>
+    </g>
+  </g>
+</svg>

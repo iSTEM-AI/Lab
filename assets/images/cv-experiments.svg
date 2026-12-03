@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Three Smartphone Computer Vision Science Micro-Labs">
+  <rect width="880" height="300" rx="20" fill="#0F172A"/>
+  <!-- Panel 1: Flame Test -->
+  <g transform="translate(22, 24)">
+    <rect width="266" height="252" rx="16" fill="#1E293B" stroke="#334155"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#FBB017">CHEMISTRY · CV SPECTROSCOPY</text>
+    <text x="18" y="50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Metal Ion Flame Test</text>
+    <!-- Flame visual -->
+    <rect x="18" y="66" width="230" height="114" rx="12" fill="#0B1120"/>
+    <path d="M133 82 C156 114 162 146 133 160 C104 146 110 114 133 82 Z" fill="#10B981"/>
+    <path d="M133 105 C146 125 148 145 133 154 C118 145 120 125 133 105 Z" fill="#6EE7B7"/>
+    <rect x="96" y="76" width="74" height="90" rx="6" fill="none" stroke="#FBB017" stroke-width="2" stroke-dasharray="5,3"/>
+    <text x="26" y="92" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="10.5" fill="#7AC143">RGB: 18, 204, 132</text>
+    <text x="26" y="108" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="10.5" fill="#38BDF8">ION: Cu²⁺ (96.4%)</text>
+    <text x="18" y="204" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">Materials: Nichrome loop, salt sample,</text>
+    <text x="18" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">spirit burner, smartphone camera.</text>
+    <rect x="18" y="228" width="110" height="16" rx="8" fill="#1663A8"/>
+    <text x="73" y="239.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#FFF">WASSCE / IGCSE</text>
+  </g>
+
+  <!-- Panel 2: Pendulum -->
+  <g transform="translate(307, 24)">
+    <rect width="266" height="252" rx="16" fill="#1E293B" stroke="#334155"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#38BDF8">PHYSICS · MOTION TRACKING</text>
+    <text x="18" y="50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Pendulum &amp; Gravity (g)</text>
+    <rect x="18" y="66" width="230" height="114" rx="12" fill="#0B1120"/>
+    <line x1="133" y1="74" x2="178" y2="146" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="133" y1="74" x2="88" y2="146" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <path d="M88 146 Q133 168 178 146" stroke="#38BDF8" stroke-width="2" fill="none"/>
+    <circle cx="178" cy="146" r="11" fill="#FBB017"/>
+    <rect x="162" y="130" width="32" height="32" rx="5" fill="none" stroke="#7AC143" stroke-width="2"/>
+    <text x="26" y="92" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="10.5" fill="#7AC143">L = 0.50m | T = 1.42s</text>
+    <text x="26" y="108" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="10.5" fill="#FBB017">g = 9.79 m/s²</text>
+    <text x="18" y="204" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">Materials: String, washer/stone bob,</text>
+    <text x="18" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">ruler, classroom desk &amp; phone camera.</text>
+    <rect x="18" y="228" width="126" height="16" rx="8" fill="#7AC143"/>
+    <text x="81" y="239.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#FFF">NaCCA SHS / AP Phys</text>
+  </g>
+
+  <!-- Panel 3: Water & Colorimetry -->
+  <g transform="translate(592, 24)">
+    <rect width="266" height="252" rx="16" fill="#1E293B" stroke="#334155"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#7AC143">ENV SCIENCE · COLORIMETRY</text>
+    <text x="18" y="50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Water pH &amp; Filtration</text>
+    <rect x="18" y="66" width="230" height="114" rx="12" fill="#0B1120"/>
+    <!-- 4 color calibration cups -->
+    <rect x="34" y="114" width="34" height="50" rx="5" fill="#EF4444" fill-opacity="0.8"/>
+    <rect x="82" y="114" width="34" height="50" rx="5" fill="#F59E0B" fill-opacity="0.8"/>
+    <rect x="130" y="114" width="34" height="50" rx="5" fill="#10B981" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="178" y="114" width="34" height="50" rx="5" fill="#3B82F6" fill-opacity="0.8"/>
+    <text x="26" y="92" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="10.5" fill="#7AC143">pH: 7.1 (Neutral)</text>
+    <text x="26" y="106" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="10.5" fill="#38BDF8">Turbidity: -68% NTU</text>
+    <text x="18" y="204" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">Materials: Red cabbage / litmus strip,</text>
+    <text x="18" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#CBD5E1">sand-charcoal filter, white paper card.</text>
+    <rect x="18" y="228" width="122" height="16" rx="8" fill="#E52521"/>
+    <text x="79" y="239.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#FFF">SDG 6 · Gen Science</text>
+  </g>
+</svg>
